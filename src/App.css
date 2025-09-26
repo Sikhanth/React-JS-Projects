@@ -1,0 +1,29 @@
+
+body {
+    background-color: #ef5a5a;
+    margin: 0;                
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: center;      /* vertical center */
+    height: 100vh; 
+}
+.container {
+    background-color: #d4edda; /* light green */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.btn-container button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #28a745; /* green */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
